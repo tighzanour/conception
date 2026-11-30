@@ -1,7 +1,5 @@
 # Programmation
 
-## Sélection aléatoire des rôles (Nour)
-
 ### Objectif de la démo de faisabilité
 
 Vérifier que le prototype Unity peut attribuer un rôle différent à chacun des quatre postes, l’annoncer à l’écran et conserver la même attribution au chargement de la forêt.
