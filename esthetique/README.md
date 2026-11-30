@@ -1,5 +1,9 @@
 # Esthétique
 
+- Interface utilisateur (IU ou UI en anglais)
+- Concept art ↗️
+- Démonstration d’intégration
+- Soundboard (ambiances et sons ponctuels)
 
 ...
 
