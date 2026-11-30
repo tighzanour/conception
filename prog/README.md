@@ -45,5 +45,5 @@ flowchart TD
 Le test automatisé a vérifié **150 tirages sans doublon** et confirmé que chaque rôle pouvait apparaître à chacun des quatre postes. Dans la démo sur un seul PC, le poste A voit la révélation initiale. Une fois en forêt, les touches **1 à 4** permettent de vérifier les rôles des quatre postes simulés.
 
 ## Multijoueur (Bradley)
-...
 
+...
