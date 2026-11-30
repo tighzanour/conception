@@ -1,14 +1,44 @@
 # Programmation
 
-### Objectif de la démo de faisabilité
+## Sélection aléatoire des rôles (Nour)
 
-Démontrer que le prototype Unity peut attribuer un rôle différent à chacun des quatre postes, l’annoncer à l’écran et conserver la même attribution au chargement de la forêt.
+Au début de chaque manche de *L’Imitateur*, les quatre postes reçoivent chacun un rôle différent. C’est comme mélanger quatre cartes et en distribuer une à chaque poste. Les cartes sont **Imitateur**, **Cartographe**, **Radio-opérateur** et **Porteur de charge**. Comme chaque carte existe en un seul exemplaire, un rôle ne peut être donné qu’à un seul poste. Chaque poste a **une chance sur quatre** de recevoir un rôle précis.
 
-### Fonctionnement du tirage
+### 1. Le joueur lance la manche
 
-Quand le joueur appuie sur **Prêt**, le lobby lance un compte à rebours de 10 secondes. Le script `TirageRoles.cs` crée ensuite un tableau qui contient les quatre rôles, chacun une seule fois : **Imitateur**, **Cartographe**, **Radio-opérateur** et **Porteur de charge**.
+Dans le lobby, le joueur appuie sur **Prêt**. Après le décompte de trois secondes, Unity mélange les quatre rôles et associe un résultat à chacun des postes A, B, C et D.
 
-Le script mélange le tableau avec l’algorithme de **Fisher-Yates**. En partant de la dernière case, il choisit au hasard une case parmi celles qui restent et échange leurs rôles. Après le mélange, les cases du tableau correspondent aux postes A, B, C et D. Chaque poste a 25 % (100 / 4) de chances de recevoir un rôle donné.
+![Le lobby du prototype avec les postes A à D, le décompte et le bouton Prêt](../scenario/images/01-lobby.png)
+
+### 2. Le joueur découvre son rôle
+
+Quand les noms commencent à défiler, Unity connaît déjà le résultat. Le défilement ralentit, puis s’arrête sur le rôle attribué au joueur. Les quatre rôles ont la même durée d’animation et le même son de révélation.
+
+![Le poste A découvre son rôle de Porteur de charge à la fin du tirage](./images/02-tirage.png)
+
+### 3. Le rôle accompagne le joueur dans la forêt
+
+La forêt utilise le résultat du tirage pour donner à chaque poste ses commandes et son équipement. Lors de la manche illustrée, le poste A a reçu **Porteur de charge**. On retrouve ce même rôle à côté de **Joueur A** dans le bilan, où les quatre attributions sont révélées.
+
+![Bilan de la manche confirmant les quatre rôles, dont Porteur de charge pour le joueur A](../scenario/images/06-resume.png)
+
+### Schéma du tirage
+
+```mermaid
+flowchart TD
+    pret["Le joueur appuie sur Prêt"]
+    chrono["Le lobby lance un décompte de 3 s"]
+    melange["Unity mélange et attribue les quatre rôles"]
+    revelation["Le défilement révèle le rôle du poste A"]
+    foret["La forêt initialise les quatre postes"]
+
+    pret --> chrono --> melange --> revelation --> foret
+    melange -.->|"Même attribution"| foret
+```
+
+### Le code derrière le mélange
+
+Dans `TirageRoles.cs`, les quatre rôles sont rangés dans un tableau. Le code part de la dernière case, choisit au hasard une case parmi celles qui restent et échange leurs rôles. Il recommence avec les cases précédentes. Cette méthode s’appelle le **mélange de Fisher-Yates**.
 
 ```csharp
 for (int i = roles.Length - 1; i > 0; i--)
@@ -18,31 +48,11 @@ for (int i = roles.Length - 1; i > 0; i--)
 }
 ```
 
-### Révélation du rôle
+`EcranTirage.cs` utilise l’attribution pour afficher le rôle au bon moment. `PartieForet.cs` utilise cette même attribution pour préparer les quatre postes en début de partie.
 
-Le rôle du poste A est déjà attribué quand le défilement commence. `EcranTirage.cs` place ce rôle à la fin de la bande. L’animation ralentit, marque une courte pause, puis révèle le rôle avec le même son et la même durée pour les quatre résultats possibles.
+### Ce que la démo permet de vérifier
 
-Une fois l’animation terminée, `PartieForet.cs` récupère le tableau du tirage et initialise les quatre postes avec leurs rôles et leurs équipements.
-
-### Schéma du système
-
-```mermaid
-flowchart TD
-    pret["Le joueur appuie sur Prêt"]
-    chrono["Le lobby lance un décompte de 3 s"]
-    tirage["TirageRoles.cs mélange les quatre rôles"]
-    tableau["Le tableau associe un rôle à chaque poste de A à D"]
-    revelation["EcranTirage.cs révèle le rôle du poste A"]
-    foret["PartieForet.cs initialise les quatre postes"]
-
-    pret --> chrono --> tirage --> tableau --> revelation
-    revelation -->|"Fin de l’animation"| foret
-    tableau -.->|"Même attribution"| foret
-```
-
-### Validation dans Unity
-
-Le test automatisé a vérifié **150 tirages sans doublon** et confirmé que chaque rôle pouvait apparaître à chacun des quatre postes. Dans la démo sur un seul PC, le poste A voit la révélation initiale. Une fois en forêt, les touches **1 à 4** permettent de vérifier les rôles des quatre postes simulés.
+Dans le prototype sur un seul PC, on voit d’abord le tirage du poste A. Une fois en forêt, les touches **1 à 4** permettent de passer d’un poste simulé à l’autre et de vérifier les rôles. Un test automatisé a vérifié **150 tirages sans doublon** et confirmé que chacun des rôles pouvait apparaître à chacun des quatre postes.
 
 ## Multijoueur (Bradley)
 
