@@ -37,7 +37,7 @@ Catégorie	Logiciel / système	Utilisation
 
 
 ## Synoptique
-![synoptique](technique/Synoptique.png)
+![synoptique](conception/technique/Synoptique.png)
 
 ## Plans
 
