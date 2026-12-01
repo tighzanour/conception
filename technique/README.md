@@ -37,6 +37,7 @@ Catégorie	Logiciel / système	Utilisation
 
 
 ## Synoptique
+![synoptique](relative/path/in/repository/to/image.svg)
 
 ## Plans
 
