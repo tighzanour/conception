@@ -56,6 +56,7 @@ Cette architecture permet de conserver un environnement de jeu commun tout en of
 ![haut](https://github.com/tighzanour/conception/blob/main/technique/haut_appareils.png)
 ![dessus](https://github.com/tighzanour/conception/blob/main/technique/vue_dessus.png)
 ![face](https://github.com/tighzanour/conception/blob/main/technique/vue_face.png)
+![jeu](https://github.com/tighzanour/conception/blob/main/technique/vue_jeu.png)
 <!--
 Plans d'implantation 2D et 3D
 -->
