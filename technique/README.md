@@ -45,3 +45,13 @@ Plans d'implantation 2D et 3D
 -->
 
 ## Budget
+Équipement	Quantité	Coût estimé
+Casques-micros filaires	4	220–380 $
+Amplificateur / distributeur de casques	1	72 $
+Hub USB 3.0 alimenté	1	40–60 $
+Petit rideau noir	1	17 $
+Tringle à rideau	1	14 $
+BUDGET TOTAL ESTIMÉ
+417–624 $ CAD
+Taxes québécoises incluses.
+Budget cible à prévoir : 520 $ CAD
