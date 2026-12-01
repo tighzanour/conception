@@ -57,9 +57,7 @@ Cette architecture permet de conserver un environnement de jeu commun tout en of
 ![dessus](https://github.com/tighzanour/conception/blob/main/technique/vue_dessus.png)
 ![face](https://github.com/tighzanour/conception/blob/main/technique/vue_face.png)
 ![jeu](https://github.com/tighzanour/conception/blob/main/technique/vue_jeu.png)
-<!--
-Plans d'implantation 2D et 3D
--->
+![2d](https://github.com/tighzanour/conception/blob/main/technique/plan_2d.png)
 
 ## Budget
 Équipement	Quantité	Coût estimé
