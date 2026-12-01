@@ -54,6 +54,7 @@ Cette architecture permet de conserver un environnement de jeu commun tout en of
 
 ## Plans
 ![haut](https://github.com/tighzanour/conception/blob/main/technique/haut_appareils.png)
+![dessus]()
 <!--
 Plans d'implantation 2D et 3D
 -->
