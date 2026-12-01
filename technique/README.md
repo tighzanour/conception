@@ -37,7 +37,7 @@ Catégorie	Logiciel / système	Utilisation
 
 
 ## Synoptique
-![synoptique]([technique/Synoptique.png](https://github.com/tighzanour/conception/blob/main/technique/Synoptique.png))
+![technique/Synoptique.png](https://github.com/tighzanour/conception/blob/main/technique/Synoptique.png))
 
 ## Plans
 
