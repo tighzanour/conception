@@ -69,3 +69,5 @@ Cette architecture permet de conserver un environnement de jeu commun tout en of
 
 BUDGET TOTAL ESTIMÉ : 417–624 $ CAD + les taxes 
 - Budget cible à prévoir : 520 $ CAD
+
+https://youtu.be/kRa-Sdtp-mg
