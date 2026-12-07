@@ -37,7 +37,7 @@ Catégorie	Logiciel / système	Utilisation
 
 
 ## Synoptique
-![technique/Synoptique.png](https://github.com/tighzanour/conception/blob/main/technique/Synoptique.png)
+![Synoptique de l’installation](./Synoptique.png)
 
 L'installation repose sur un ordinateur central qui exécute une seule application Unity et gère une partie multijoueur locale pouvant accueillir jusqu'à quatre joueurs simultanément. Les quatre joueurs partagent le même environnement virtuel, mais disposent chacun de leur propre écran, de leur propre caméra, de leur interface utilisateur et de leur manette.
 
@@ -53,11 +53,11 @@ Cette architecture permet de conserver un environnement de jeu commun tout en of
 
 
 ## Plans
-![haut](https://github.com/tighzanour/conception/blob/main/technique/haut_appareils.png)
-![dessus](https://github.com/tighzanour/conception/blob/main/technique/vue_dessus.png)
-![face](https://github.com/tighzanour/conception/blob/main/technique/vue_face.png)
-![jeu](https://github.com/tighzanour/conception/blob/main/technique/vue_jeu.png)
-![2d](https://github.com/tighzanour/conception/blob/main/technique/plan_2d.png)
+![Vue des appareils](./haut_appareils.png)
+![Vue de dessus de l’installation](./vue_dessus.png)
+![Vue de face de l’installation](./vue_face.png)
+![Vue du poste de jeu](./vue_jeu.png)
+![Plan 2D de l’installation](./plan_2d.png)
 
 ## Budget
 Équipement	Quantité	Coût estimé
