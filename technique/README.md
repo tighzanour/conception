@@ -73,4 +73,8 @@ BUDGET TOTAL ESTIMÉ : 417–624 $ CAD + les taxes
 ## Demo technique
 https://github.com/user-attachments/assets/966dd21f-268d-46fc-93ec-e334a52187bb
 
+## Processus de recherche
+https://github.com/user-attachments/assets/fe86dd65-42c4-4edb-9342-d85dfe09ad7a
+
+
 
