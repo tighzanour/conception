@@ -232,5 +232,3 @@ Trois étapes suivent le joueur, de son arrivée au bilan de la manche.
 ## Référence
 
 - [Compendium · Scénarisation](https://t-o-f.info/aide/#/creation/interactivite/scenarisation/)
-
-Texte abrégé avec OpenAI Codex (GPT-6.1). Requête « raccourcit tous les textes dans scenario ».
