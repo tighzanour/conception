@@ -71,4 +71,4 @@ BUDGET TOTAL ESTIMÉ : 417–624 $ CAD + les taxes
 - Budget cible à prévoir : 520 $ CAD
 
 ## Demo technique
-[![Watch the video](https://youtu.be/kRa-Sdtp-mg)
+![Watch the video](https://youtu.be/kRa-Sdtp-mg)
